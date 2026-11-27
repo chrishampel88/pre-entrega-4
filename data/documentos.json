@@ -1,0 +1,92 @@
+[
+  {
+    "id": "contrato_hosting",
+    "text": "Contrato de servicios con el proveedor de hosting, vigente por 12 meses.",
+    "category": "legal",
+    "author": "User1"
+  },
+  {
+    "id": "acuerdo_nda",
+    "text": "Acuerdo de confidencialidad (NDA) firmado con la agencia de diseño.",
+    "category": "legal",
+    "author": "User1"
+  },
+  {
+    "id": "politica_licencias",
+    "text": "Política de licencias: 15 días de vacaciones y licencia por estudio.",
+    "category": "hr",
+    "author": "User2"
+  },
+  {
+    "id": "manual_onboarding",
+    "text": "Manual de onboarding para empleados nuevos del área de ventas.",
+    "category": "hr",
+    "author": "User2"
+  },
+  {
+    "id": "presupuesto_2026",
+    "text": "Presupuesto anual 2026 con el detalle de gastos por departamento.",
+    "category": "finanzas",
+    "author": "User3"
+  },
+  {
+    "id": "politica_privacidad",
+    "text": "Política de privacidad: los datos personales de clientes se conservan por 24 meses y solo accede el personal autorizado.",
+    "category": "legal",
+    "author": "User1"
+  },
+  {
+    "id": "terminos_servicio",
+    "text": "Términos y condiciones del servicio de soporte técnico: atención de lunes a viernes y tiempo de respuesta de 48 horas.",
+    "category": "legal",
+    "author": "User1"
+  },
+  {
+    "id": "contrato_mantenimiento",
+    "text": "Contrato de mantenimiento informático: incluye revisión preventiva mensual de computadoras y asistencia remota.",
+    "category": "legal",
+    "author": "User1"
+  },
+  {
+    "id": "capacitacion_empleados",
+    "text": "Plan de capacitación: los empleados nuevos reciben dos cursos internos de seguridad informática durante su primer mes.",
+    "category": "hr",
+    "author": "User2"
+  },
+  {
+    "id": "trabajo_remoto",
+    "text": "Política de trabajo remoto: se permite trabajar desde casa dos días por semana con autorización del responsable.",
+    "category": "hr",
+    "author": "User2"
+  },
+  {
+    "id": "evaluacion_desempeno",
+    "text": "Evaluación de desempeño: cada empleado recibe una devolución de su responsable cada seis meses.",
+    "category": "hr",
+    "author": "User2"
+  },
+  {
+    "id": "reembolso_gastos",
+    "text": "Política de reintegros: los gastos de viaje se devuelven al presentar comprobantes dentro de los 30 días.",
+    "category": "finanzas",
+    "author": "User3"
+  },
+  {
+    "id": "facturacion_clientes",
+    "text": "Procedimiento de facturación: las facturas a clientes se emiten el primer día hábil de cada mes.",
+    "category": "finanzas",
+    "author": "User3"
+  },
+  {
+    "id": "presupuesto_marketing",
+    "text": "Presupuesto de marketing 2026: se destinan 500000 pesos para publicidad digital y campañas en redes sociales.",
+    "category": "finanzas",
+    "author": "User3"
+  },
+  {
+    "id": "pagos_proveedores",
+    "text": "Calendario de pagos: las facturas de proveedores aprobadas se pagan los días 10 y 25 de cada mes.",
+    "category": "finanzas",
+    "author": "User3"
+  }
+]

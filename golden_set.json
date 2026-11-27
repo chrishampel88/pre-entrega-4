@@ -1,0 +1,32 @@
+[
+  {
+    "pregunta": "¿Cuántos meses dura el contrato del hosting?",
+    "documentos_relevantes": [
+      "contrato_hosting"
+    ]
+  },
+  {
+    "pregunta": "¿Con quién se firmó el acuerdo de confidencialidad NDA?",
+    "documentos_relevantes": [
+      "acuerdo_nda"
+    ]
+  },
+  {
+    "pregunta": "¿Cuántos días de vacaciones establece la política de licencias?",
+    "documentos_relevantes": [
+      "politica_licencias"
+    ]
+  },
+  {
+    "pregunta": "¿Para qué área es el manual de onboarding?",
+    "documentos_relevantes": [
+      "manual_onboarding"
+    ]
+  },
+  {
+    "pregunta": "¿Qué información incluye el presupuesto anual 2026?",
+    "documentos_relevantes": [
+      "presupuesto_2026"
+    ]
+  }
+]
