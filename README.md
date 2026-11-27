@@ -70,15 +70,26 @@ Se ejecutan 5 preguntas contra el recuperador, correspondientes a los 5 document
 
 Como en este dataset cada documento genera un único fragmento, ambas métricas están alineadas a nivel documento. En datasets con fragmentación múltiple haría falta etiquetar relevancia por chunk para medir con más rigor.
 
-### Resultados
+### Resultados de evaluación
 
-**Pendiente de ejecutar con API keys válidas.** No se incluyen cifras inventadas. Después de correr `python evaluate.py`, copiar aquí el resultado real:
+Se evaluaron 15 documentos utilizando 5 preguntas del Golden Set.
 
-```text
-Preguntas evaluadas: 5
-Precision@5 promedio: [valor de la consola]
-Recall@5 promedio: [valor de la consola]
-```
+| Métrica | Resultado |
+|---|---|
+| Preguntas evaluadas | 5 |
+| Precision@5 promedio | 0.20 (20 %) |
+| Recall@5 promedio | 1.00 (100 %) |
+
+El documento esperado apareció entre los primeros cinco resultados
+en todas las consultas. En cuatro de las cinco preguntas apareció
+en la primera posición.
+
+La Precision@5 fue de 0.20 porque cada pregunta tiene un único
+documento marcado como relevante y el sistema devuelve cinco
+resultados. Por lo tanto, ese es el máximo posible con este
+Golden Set.
+
+Los resultados corresponden a un dataset educativo pequeño.
 
 ## Notas
 

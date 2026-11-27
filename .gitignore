@@ -1,11 +1,7 @@
-# Claves privadas
 .env
-# Entorno virtual
 .venv/
 venv/
-# Python
 __pycache__/
 *.pyc
-# Archivos de IDE
 .vscode/
 .idea/
